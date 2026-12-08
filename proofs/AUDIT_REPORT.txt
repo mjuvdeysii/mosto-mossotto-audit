@@ -1,14 +1,14 @@
 ==================================================================
  Moss & Otto (摸索台灯) — Automated Privacy & Offline Audit Report
 ==================================================================
-Date (UTC)              : 2026-12-08T01:26:38Z
-Source Commit SHA       : fbc8a24b1c582bafd011f17ef9a4db05eb8f91a5
-Cloud CI Run ID         : 47956311925
-TestFlight Release      : v2.0 (Build 635, ASC ID b1192624-b5eb-4421-a85d-15d55bdc9152, state=VALID)
+Date (UTC)              : 2026-12-08T05:07:17Z
+Source Commit SHA       : fb9c61b7d8d963619a82edea40469f72384b7720
+Cloud CI Run ID         : 47990521545 (all 8 suites) / 47982537137 (TestFlight)
+TestFlight Release      : v2.0 (Build 638, ASC ID 3b23b4b3-5267-4e03-8fb5-e170dd78f8d8, state=VALID)
 App Bundle ID           : app.mossling
 App Store ID            : 6825856138
 ------------------------------------------------------------------
-PASS  ci.build_and_test_suite (62 test cases passed, 0 failures)
+PASS  ci.build_and_test_suite (83 test cases passed across 8 suites: DataTests, LogicTests, WidgetProTests, CraftDelightTests, HeirloomCraftTests, NightSiriTests, MascotTests, ScreenshotTests; 0 failures)
 PASS  ci.offline_network_assertion (0 outbound connections/requests in proofs/NET_LOG_PROOF.txt)
 PASS  ci.ssot_privacy_and_legal_gate (PIPL, Minor Protection, VERSION sync verified)
 PASS  ci.pre_upload_plist_hardening (UIFileSharingEnabled=false, LSSupportsOpeningDocumentsInPlace=false, zero NSPhotoLibraryUsageDescription)
