@@ -1,14 +1,14 @@
 ==================================================================
  Moss & Otto (摸索台灯) — Automated Privacy & Offline Audit Report
 ==================================================================
-Date (UTC)              : 2026-12-08T05:07:17Z
-Source Commit SHA       : fb9c61b7d8d963619a82edea40469f72384b7720
-Cloud CI Run ID         : 47990521545 (all 8 suites) / 47982537137 (TestFlight)
-TestFlight Release      : v2.0 (Build 638, ASC ID 3b23b4b3-5267-4e03-8fb5-e170dd78f8d8, state=VALID)
+Date (UTC)              : 2026-12-08T06:13:00Z
+Source Commit SHA       : 9c875f7a4d5ac1a3f052afdc44bc0ad7810f7de4
+Cloud CI Run ID         : 47992917541 (all 8 suites + TestFlight)
+TestFlight Release      : v2.0 (Build 643, ASC ID 2a70559e-640e-48ce-9b4e-7d10502ed6b9, state=VALID)
 App Bundle ID           : app.mossling
 App Store ID            : 6825856138
 ------------------------------------------------------------------
-PASS  ci.build_and_test_suite (83 test cases passed across 8 suites: DataTests, LogicTests, WidgetProTests, CraftDelightTests, HeirloomCraftTests, NightSiriTests, MascotTests, ScreenshotTests; 0 failures)
+PASS  ci.build_and_test_suite (83 test cases passed across 8 suites: CraftDelightTests, DataTests, HeirloomCraftTests, LogicTests, MascotTests, NightSiriTests, ScreenshotTests, WidgetProTests; 0 failures)
 PASS  ci.offline_network_assertion (0 outbound connections/requests in proofs/NET_LOG_PROOF.txt)
 PASS  ci.ssot_privacy_and_legal_gate (PIPL, Minor Protection, VERSION sync verified)
 PASS  ci.pre_upload_plist_hardening (UIFileSharingEnabled=false, LSSupportsOpeningDocumentsInPlace=false, zero NSPhotoLibraryUsageDescription)

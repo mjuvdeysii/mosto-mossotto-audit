@@ -1,20 +1,12 @@
-Network events from the app's processes during the simulator tests (      17 log lines)
+# Source Commit SHA : 9c875f7a4d5ac1a3f052afdc44bc0ad7810f7de4
+# Cloud CI Run ID   : 47992917541
+# TestFlight Build  : v2.0 (Build 643, ASC ID 2a70559e-640e-48ce-9b4e-7d10502ed6b9, state=VALID)
+# Offline Assertion : PASS (0 outbound connections/requests)
+Network events from the app's processes during the simulator tests (       4 log lines)
 -- connections and requests --
    1 
 -- every line, deduplicated (timestamps and ids removed) --
-   2 Df Mossling[13488:b379] [com.apple.network:] networkd_settings_read_from_file_locked initialized networkd settings by reading plist directly
-   1 Timestamp               Ty Process[PID:TID]
-   1 getpwuid_r did not find a match for uid 501
-   1 Filtering the log data using "process BEGINSWITH "Mossling" AND (subsystem == "com.apple.network" OR subsystem == "com.apple.CFNetwork" OR subsystem == "com.apple.nsurlsessiond")"
-   1 Df Mossling[13488:b379] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [E7BC8442-DACA-4462-8144-06B9184B85ED] (global parent) (reporting strategy default) complete (reason success)>
-   1 Df Mossling[13488:b379] [com.apple.network:activity] Unset the global parent activity
-   1 Df Mossling[13488:b379] [com.apple.network:activity] Set activity <nw_activity 50:1 [E7BC8442-DACA-4462-8144-06B9184B85ED] (reporting strategy default)> as the global parent
-   1 Df Mossling[13488:b379] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [CF5CFE29-A16D-4291-A354-AC52538EC339] (reporting strategy default)>
-   1 Df Mossling[13488:b379] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [E7BC8442-DACA-4462-8144-06B9184B85ED] (reporting strategy default)>
-   1 Df Mossling[13488:b379] [com.apple.network:activity] <nw_activity 50:2 [CF5CFE29-A16D-4291-A354-AC52538EC339] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 12474ms
-   1 Df Mossling[13488:b379] [com.apple.network:activity] <nw_activity 50:1 [E7BC8442-DACA-4462-8144-06B9184B85ED] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), dura
-   1 Db Mossling[13488:b379] [com.apple.network:activity] No threshold for app_launch:extended_app_launch, returning NW_ACTIVITY_DURATION_INVALID
-   1 Db Mossling[13488:b379] [com.apple.network:activity] No threshold for app_launch:app_launch, returning NW_ACTIVITY_DURATION_INVALID
-   1 Db Mossling[13488:b379] [com.apple.network:activity] No threshold for activity <nw_activity 50:2 [CF5CFE29-A16D-4291-A354-AC52538EC339] (reporting strategy default) complete (reason success)>
-   1 Db Mossling[13488:b379] [com.apple.network:activity] No threshold for activity <nw_activity 50:1 [E7BC8442-DACA-4462-8144-06B9184B85ED] (global parent) (reporting strategy default) complete (reason success)>
-   1 Child process terminated with signal 15: Terminated
+   1 Underlying error (domain=com.apple.SimLaunchHostService.RequestError, code=3):
+   1 Process spawn via launchd failed because device is not booted.
+   1 An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+   1 	Bad or unknown session: com.apple.CoreSimulator.SimDevice.79C39062-C95E-4A7E-AACE-1D4AE134039F
