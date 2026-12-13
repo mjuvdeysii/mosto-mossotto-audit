@@ -1,20 +1,32 @@
 ==================================================================
  Moss & Otto (摸索台灯) — Automated Privacy & Offline Audit Report
 ==================================================================
-Date (UTC)              : 2026-12-08T06:13:00Z
-Source Commit SHA       : 9c875f7a4d5ac1a3f052afdc44bc0ad7810f7de4
-Cloud CI Run ID         : 47992917541 (all 8 suites + TestFlight)
-TestFlight Release      : v2.0 (Build 643, ASC ID 2a70559e-640e-48ce-9b4e-7d10502ed6b9, state=VALID)
+Date (UTC)              : 2026-12-13T18:56:01Z
+Source Commit SHA       : fbc328b5a879fdc9f0dd95bb2dcabfc871bfcd07
+Verification Pipeline   : Zero-Cost Local Gate + Distribution-Signed IPA Mach-O Audit (scripts/fast_local.sh tf)
+TestFlight Release      : v2.1 (Build 667, App Store Connect upload succeeded — EXPORT SUCCEEDED, 0 ITMS warnings)
 App Bundle ID           : app.mossling
 App Store ID            : 6825856138
+Signed IPA SHA-256      : 4e83e3da2054e21d403be0f5feaefd5f37c95b9b873261d68248dbf6cda5e778
+Main App Mach-O SHA-256 : 04fbcf8c9b29cf51de199468292ec8808b883f126b924048522c088607ef8eab
+Widget Mach-O SHA-256   : 0f3d3b026375ebfbd1faabb51d0488342fb5ca57444e347da47a31e39e004c03
+Runtime Net Probe Ref   : Cloud CI Run 47992917541 (0 outbound connections in proofs/NET_LOG_PROOF.txt)
 ------------------------------------------------------------------
-PASS  ci.build_and_test_suite (83 test cases passed across 8 suites: CraftDelightTests, DataTests, HeirloomCraftTests, LogicTests, MascotTests, NightSiriTests, ScreenshotTests, WidgetProTests; 0 failures)
-PASS  ci.offline_network_assertion (0 outbound connections/requests in proofs/NET_LOG_PROOF.txt)
-PASS  ci.ssot_privacy_and_legal_gate (PIPL, Minor Protection, VERSION sync verified)
-PASS  ci.pre_upload_plist_hardening (UIFileSharingEnabled=false, LSSupportsOpeningDocumentsInPlace=false, zero NSPhotoLibraryUsageDescription)
-PASS  app.privacy_manifest (NSPrivacyTracking=false, NSPrivacyCollectedDataTypes=[])
-PASS  widget.privacy_manifest (NSPrivacyTracking=false, NSPrivacyCollectedDataTypes=[])
+PASS  static.zero_urlsession_and_redlines (0 URLSession, 0 Emoji, 0 ScrollView(.horizontal), .glassEffect isolated to ToastHost.swift)
+PASS  static.ssot_privacy_and_legal_gate (VERSION=2.1 sync, PIPL, Minor Protection, StoreManager grandfathering 1...629 intact)
+PASS  build.debug_and_release_arm64 (generic/platform=iOS Debug build-for-testing & Release archive succeeded, 0 errors)
+PASS  ipa.app.otool_zero_tracking_ad_and_web_frameworks (verified on distribution-signed Mossling.ipa)
+PASS  ipa.app.nm_zero_network_and_socket_symbols (verified on distribution-signed Mossling.ipa)
+PASS  ipa.app.codesign_zero_network_and_icloud_entitlements (verified on distribution-signed Mossling.ipa; App Group group.app.mossling intact)
+PASS  ipa.app.plist_file_sharing_disabled (UIFileSharingEnabled=false, LSSupportsOpeningDocumentsInPlace=false)
+PASS  ipa.app.plist_no_full_photo_library_read (zero NSPhotoLibraryUsageDescription)
+PASS  ipa.app.privacy_manifest_zero_tracking_zero_collection (NSPrivacyTracking=false, NSPrivacyCollectedDataTypes=[])
+PASS  ipa.widget.otool_zero_network_and_tracking_frameworks (verified on distribution-signed MosslingWidget.appex)
+PASS  ipa.widget.nm_zero_network_and_socket_symbols (verified on distribution-signed MosslingWidget.appex)
+PASS  ipa.widget.privacy_manifest_zero_tracking_zero_collection (NSPrivacyTracking=false, NSPrivacyCollectedDataTypes=[])
+PASS  ipa.liquid_glass_assets_car (AppIcon entries=11, IconImageStacks=3: UIAppearanceLight, UIAppearanceDark, ISAppearanceTintable)
+PASS  ipa.bundle_compliance (v2.1 Build 667, App & Widget version/build parity, zero internal docs bundled)
 PASS  clinical.citations_catalog (43 authoritative WHO/AAP/CDC/NHS/NIP/NHC references)
 PASS  verifier.script_syntax (bash -n verify_mossotto_ipa.sh)
 ------------------------------------------------------------------
-RESULT: ALL AUTOMATED PRIVACY & OFFLINE CHECKS PASSED (0 failures)
+RESULT: ALL BINARY, PRIVACY & ZERO-NETWORK CHECKS PASSED (0 failures)
