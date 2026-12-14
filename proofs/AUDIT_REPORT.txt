@@ -1,15 +1,15 @@
 ==================================================================
  Moss & Otto (摸索台灯) — Automated Privacy & Offline Audit Report
 ==================================================================
-Date (UTC)              : 2026-12-14T00:49:13Z
-Source Commit SHA       : 4b7a6b8c6b83e7eba7c7bbbe1e0c2edb9719849e
+Date (UTC)              : 2026-12-14T02:54:14Z
+Source Commit SHA       : 0a7cf526f6bd6ad53b8653c3fa041bb8d1edd374
 Verification Pipeline   : Zero-Cost Local Gate + Distribution-Signed IPA Mach-O Audit (scripts/fast_local.sh tf)
-TestFlight Release      : v2.1 (Build 671, App Store Connect upload succeeded — EXPORT SUCCEEDED, 0 ITMS warnings)
+TestFlight Release      : v2.1 (Build 674, App Store Connect upload succeeded — EXPORT SUCCEEDED, 0 ITMS warnings)
 App Bundle ID           : app.mossling
 App Store ID            : 6825856138
-Signed IPA SHA-256      : d1df6ea68e66f1726a15dc09663e761a8a17b6fcb96acf7f139ab6a7f2027633
-Main App Mach-O SHA-256 : 2562b6c0867147c0946a34c2bbaa74feaca41c2717ed3e823f534a1d4397de6e
-Widget Mach-O SHA-256   : cebcc593d3a1c76014fb048f51261a05a273d573e4d3ae7af978ed287453c49b
+Signed IPA SHA-256      : 37ce7745e24d4d4bf81d09c349b316857ff9cc381587ecfebb62543be1e06883
+Main App Mach-O SHA-256 : 27e5607a593b4d11933f840d579728202a8afad99a113d6362f626570dcfa620
+Widget Mach-O SHA-256   : 9851a54501819acacfa6cde2e623ff1c1ebf2295c739d2c5ccefa3c286553312
 Runtime Net Probe Ref   : Cloud CI Run 47992917541 (0 outbound connections in proofs/NET_LOG_PROOF.txt)
 ------------------------------------------------------------------
 PASS  static.zero_urlsession_and_redlines (0 URLSession, 0 Emoji, 0 ScrollView(.horizontal), .glassEffect isolated to ToastHost.swift)
@@ -25,7 +25,7 @@ PASS  ipa.widget.otool_zero_network_and_tracking_frameworks (verified on distrib
 PASS  ipa.widget.nm_zero_network_and_socket_symbols (verified on distribution-signed MosslingWidget.appex)
 PASS  ipa.widget.privacy_manifest_zero_tracking_zero_collection (NSPrivacyTracking=false, NSPrivacyCollectedDataTypes=[])
 PASS  ipa.liquid_glass_assets_car (AppIcon entries=11, IconImageStacks=3: UIAppearanceLight, UIAppearanceDark, ISAppearanceTintable)
-PASS  ipa.bundle_compliance (v2.1 Build 671, App & Widget version/build parity, zero internal docs bundled)
+PASS  ipa.bundle_compliance (v2.1 Build 674, App & Widget version/build parity, zero internal docs bundled)
 PASS  clinical.citations_catalog (43 authoritative WHO/AAP/CDC/NHS/NIP/NHC references)
 PASS  verifier.script_syntax (bash -n verify_mossotto_ipa.sh)
 ------------------------------------------------------------------
